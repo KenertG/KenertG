@@ -1,14 +1,11 @@
 ## Hi there 👋
 
-
-**KenertG/KenertG** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
+My name is Kenert Gaaver, i study at LAB UAS. This profile introduction is to identify who this account belongs to :)
 
 - 🔭 I’m currently working on improving my skills with Python
 - 🌱 I’m currently learning the basics of Git 
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
+- 👯 I’m looking to collaborate on Projects
+- 🤔 I’m looking for help with 
 - 💬 Ask me about ...
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
